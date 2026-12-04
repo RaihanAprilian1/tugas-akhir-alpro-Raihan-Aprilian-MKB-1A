@@ -113,6 +113,10 @@ void parkirPilihanOperator(slotParkir slots[], int n) {
     int ch;
     while ((ch = getchar()) != '\n' && ch != EOF);
 
+    if (fgets(platInput, sizeof(platInput), stdin) == NULL) {
+        printf("Gagal membaca input plat nomor.\n\n");
+        return;
+    }
     size_t len = strlen(platInput);
     if (len > 0 && platInput[len - 1] == '\n') {
         platInput[len - 1] = '\0';
@@ -213,6 +217,36 @@ void tampilkanRekapOkupansi(const slotParkir slots[], int n) {
            totalTerisi, totalKosong, n, persenTotal);
 }
 
+void keluarkanKendaraan(slotParkir slots[], int n) {
+    int targetLantai, targetSlot;
+
+    printf("Masukkan lantai (1 atau 2): ");
+    if (scanf("%d", &targetLantai) != 1) {
+        while (getchar() != '\n');
+        printf("Input lantai harus berupa angka.\n\n");
+        return;
+    }
+    printf("Masukkan nomor slot (1 - 12): ");
+    if (scanf("%d", &targetSlot) != 1) {
+        while (getchar() != '\n');
+        printf("Input nomor slot harus berupa angka.\n\n");
+        return;
+    }
+    int idx = cariSlotTertentu(slots, n, targetLantai, targetSlot);
+    if (idx == -1) {
+        printf("Nilai lantai atau nomor slot di luar rentang yang valid.\n\n");
+        return;
+    }
+    if (slots[idx].terisi == 0) {
+        printf("Slot #%d di Lantai %d memang sedang kosong.\n\n", targetSlot, targetLantai);
+        return;
+    }
+    printf("Kendaraan %s di Lantai %d Slot #%d berhasil keluar.\n\n",
+           slots[idx].platNomor, slots[idx].lantai, slots[idx].nomorSlot);
+    slots[idx].terisi = 0;
+    strcpy(slots[idx].platNomor, "-");
+}
+
 int main(void) {
     slotParkir slots[KAPASITAS_SLOT];
     muatDataAwal(slots, KAPASITAS_SLOT);
@@ -242,7 +276,7 @@ int main(void) {
                 parkirPilihanOperator(slots, KAPASITAS_SLOT);
                 break;
             case 2:
-                tampilkanSemuaSlo(slots, KAPASITAS_SLOT);
+                tampilkanSemuaSlot(slots, KAPASITAS_SLOT);
                 break;
             case 3:
                 tampilkanRekapOkupansi(slots, KAPASITAS_SLOT);
@@ -252,7 +286,7 @@ int main(void) {
                 printf("\nDaftar slot berhasil diurutkan (TERISI di atas, lalu KOSONG).\n\n");
                 break;
             case 5:
-                Fungsi();
+                keluarkanKendaraan(slots, KAPASITAS_SLOT);
                 break;
             case 0:
                 printf("\nProgram selesai. Terima kasih.\n");
@@ -262,6 +296,5 @@ int main(void) {
                 break;
         }
     } while (menu != 0);
-
     return 0;
 }

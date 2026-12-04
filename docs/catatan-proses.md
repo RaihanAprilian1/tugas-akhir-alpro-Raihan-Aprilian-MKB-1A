@@ -23,3 +23,5 @@
 * Menambahkan validator ketika menginput plat nomor lebih dari 14 karakter atau ada **spasi** atau **tab** saat memasukan plat nomor.
 ## Hari Jumat Tanggal 4 desember 2026 (Melanjutkan kode dan menyelesaikan masalah kode)
 * Membuat kode rekap data parkir yang terisi dan juga kosong, juga yang terisi dalam persentase
+* Membuat kode untuk keluar kendaraan
+* Menyelesaikan masalah pada pilihan input plat nomor
