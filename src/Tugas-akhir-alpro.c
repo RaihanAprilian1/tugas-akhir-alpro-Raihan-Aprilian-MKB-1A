@@ -28,7 +28,7 @@ void muatDataAwal(slotParkir slots[], int n) {
      struct {
         int idx;
         const char *plat;
-    } contoh[6] = {
+    } contoh[] = {
         {0,  "T3412AB"},
         {2,  "D5821KL"},
         {5,  "B4190MN"},
@@ -36,7 +36,7 @@ void muatDataAwal(slotParkir slots[], int n) {
         {14, "F1904RS"},
         {18, "B7732UV"}
     };
-    for (int i = 0; i < 6; i++) {
+    for (int i = 0; i < sizeof (contoh)/sizeof(contoh[0]); i++) {
         int idx = contoh[i].idx;
         if (idx >= 0 && idx < n) {
             slots[idx].terisi = 1;
@@ -253,15 +253,16 @@ int main(void) {
 
     int menu;
     do {
-        printf("==============================================\n");
-        printf("     SISTEM PARKIR CERDAS MULTI-LANTAI        \n");
-        printf("==============================================\n");
-        printf("1. Parkir Kendaraan & Tiket\n");
-        printf("2. Tampilkan Seluruh Slot Parkir\n");
-        printf("3. Rekap & Persentase Okupansi Parkir\n");
-        printf("4. Urutkan Slot Berdasarkan Status\n");
-        printf("5. Keluarkan Kendaraan\n");
-        printf("0. Keluar Program\n\n");
+        printf("|==============================================|\n");
+        printf("|     SISTEM PARKIR CERDAS MULTI-LANTAI        |\n");
+        printf("|==============================================|\n");
+        printf("| 1. Parkir Kendaraan & Tiket                  |\n");            
+        printf("| 2. Tampilkan Seluruh Slot Parkir             |\n");        
+        printf("| 3. Rekap & Persentase Okupansi Parkir        |\n");
+        printf("| 4. Urutkan Slot Berdasarkan Status           |\n");
+        printf("| 5. Keluarkan Kendaraan                       |\n");
+        printf("| 0. Keluar Program                            |\n");
+        printf("|==============================================|\n\n");
         printf("Pilih menu: ");
 
         if (scanf("%d", &menu) != 1) {

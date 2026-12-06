@@ -21,7 +21,14 @@
 * Membuat code `main` agar bisa menyelesaikan masalah kodingian di Visual Studio Code, bukan di online compiler lagi 
 * Membuat kode untuk menampilkan semua slot parkir yang kosong dan yang terisi, juga membereskan masalah undifined saat membuat fungsi ini.
 * Menambahkan validator ketika menginput plat nomor lebih dari 14 karakter atau ada **spasi** atau **tab** saat memasukan plat nomor.
-## Hari Jumat Tanggal 4 desember 2026 (Melanjutkan kode dan menyelesaikan masalah kode)
+## Hari Jumat Tanggal 4 Desember 2026 (Melanjutkan kode dan menyelesaikan masalah kode)
 * Membuat kode rekap data parkir yang terisi dan juga kosong, juga yang terisi dalam persentase
 * Membuat kode untuk keluar kendaraan
 * Menyelesaikan masalah pada pilihan input plat nomor
+
+## Hari Sabtu Tanggal 5 Desember 2026 (Membuat sebagian laporan)
+* Memahami apa saja yang akan si masukan ke laporan
+* Mencoba kode jika ada masalah jadi langsung bisa di selesaikan
+
+## Hari Minggu Tanggal 6 Desember 2026 (Membuat laporan)
+* Menyelesaikan catatan pengujian 

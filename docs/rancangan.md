@@ -2,7 +2,7 @@
 
 ## Flowchart
 
-[flowchart](./image/Flowchart%20alpro.drawio%20(3).png)
+![Flowchart](./image/Flowchart%20alpro.drawio%20(3).png)
 
 ## Rancangan struct 
 
