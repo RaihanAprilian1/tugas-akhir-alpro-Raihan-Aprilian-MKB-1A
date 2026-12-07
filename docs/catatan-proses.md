@@ -32,3 +32,6 @@
 
 ## Hari Minggu Tanggal 6 Desember 2026 (Membuat laporan)
 * Menyelesaikan catatan pengujian 
+
+## Hari Senin Tanggal 7 Desember 2026 (Melanjutkan menyelesaikan laporan)
+* Membuat laporan penggunaan AI 
