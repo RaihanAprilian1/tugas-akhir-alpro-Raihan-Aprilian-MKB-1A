@@ -109,6 +109,9 @@ int main (void){
 
 ## Satu kendala yang saya alami
 * banyak sekali text yang typo hingga tidak terbaca oleh sistem dan membuat nya menjadi error dan tidak bisa di jalankan. 
+* Tidak bisa me run code nya karena ada tulisan `Fatal error`  
 
 ## Upaya Perbaikan 
-* dengan cara mengetes kode ini dan melihat apa saja yang tidak terdeklarasi karena typo lalu saya revisi kembali dan mengetesnya hingga bisa di jalankan,
+* dengan cara mengetes kode ini dan melihat apa saja yang tidak terdeklarasi karena typo lalu saya revisi kembali dan mengetesnya hingga bisa di jalankan.
+
+* Saya harus restart laptop saya, setelah di restart bisa lagi menjalankan kode nya 
