@@ -59,7 +59,7 @@ Program menggunakan tipe data bentukan `struct slotParkir` dalam bentuk *array o
 | `platNomor` | `char[15]` | Nomor polisi kendaraan untuk mencegah duplikasi data (contoh: `T1234B`, atau `"-"` jika kosong) |
 
 ### 3.2 Rancangan Algoritma *Sorting* (*Bubble Sort*)
-* **Metode:** *Bubble Sort* buatan sendiri tanpa fungsi pustaka siap pakai.
+* **Metode:** *Bubble Sort*
 * **Cara Kerja:** Program membandingkan dua elemen `struct slotParkir` yang bersebelahan secara berulang dan menukar posisinya apabila urutannya belum sesuai kriteria (mengurutkan status keterisian serta urutan `lantai` dan `nomorSlot` dari terkecil ke terbesar).
 * **Tujuan:** Menampilkan seluruh slot parkir secara rapi dan berurutan agar memudahkan operator dalam memantau slot mana saja yang masih kosong maupun yang sudah terisi.
 
