@@ -36,7 +36,7 @@ void muatDataAwal(slotParkir slots[], int n) {
         {14, "F1904RS"},
         {18, "B7732UV"}
     };
-    for (int i = 0; i < sizeof (contoh)/sizeof(contoh[0]); i++) {
+    for (size_t i = 0; i < sizeof (contoh)/sizeof(contoh[0]); i++) {
         int idx = contoh[i].idx;
         if (idx >= 0 && idx < n) {
             slots[idx].terisi = 1;

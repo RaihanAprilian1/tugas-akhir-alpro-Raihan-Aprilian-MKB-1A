@@ -35,3 +35,15 @@
 
 ## Hari Senin Tanggal 7 Desember 2026 (Melanjutkan menyelesaikan laporan)
 * Membuat laporan penggunaan AI 
+
+## Hari Selasa Tanggal 8 Desember 2026 (Membuat laporan)
+* Membuat dan menyelesaikan laporan
+* Mengubah sedikit kode agar bisa di jalankan dengan  
+```
+gcc -Wall -Wextra -std=c11 src/Tugas-akhir-alpro.c -o parkir
+.\parkir.exe 
+``` 
+## Hari Rabu Tanggal 9 Desember 2026 (Final)
+* Menbuat README
+* Membuat vidio tentang penjelasan kode
+* Menambahkan sedikit untuk laporan

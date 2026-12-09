@@ -2,8 +2,8 @@
 
 ## Sistem Parkir Cerdas Multi-Lantai (SPC)
 
-**Disusun oleh:** [Nama Lengkap Kamu]  
-**NIM / Kelas:** [NIM / Kelas Kamu]  
+**Nama:** Raihan Aprilian  
+**Kelas:** MKB 1A  
 **Mata Kuliah:** Algoritma dan Pemrograman   
 
 ---
@@ -64,6 +64,6 @@ Program menggunakan tipe data bentukan `struct slotParkir` dalam bentuk *array o
 * **Tujuan:** Menampilkan seluruh slot parkir secara rapi dan berurutan agar memudahkan operator dalam memantau slot mana saja yang masih kosong maupun yang sudah terisi.
 
 ### 3.3 Rancangan Algoritma *Searching* (*Linear Search*)
-* **Metode:** *Linear Search* buatan sendiri.
+* **Metode:** *Linear Search*.
 * **Cara Kerja:** Program menelusuri elemen array `slots[]` satu per satu dari indeks awal (`0`) hingga indeks akhir (`n - 1`) untuk mencocokkan kunci pencarian berupa `lantai` dan `nomorSlot`. Jika ditemukan, fungsi mengembalikan indeks slot tersebut; jika tidak ditemukan hingga akhir array, fungsi mengembalikan nilai `-1`.
 * **Tujuan:** Memvalidasi ketersediaan dan kesesuaian jenis kendaraan pada slot yang dituju saat kendaraan masuk, serta menemukan posisi slot yang akan dikosongkan saat kendaraan keluar.
